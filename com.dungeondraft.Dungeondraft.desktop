@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=Dungeondraft
+Comment=Tabletop encounter map creation tool
+Exec=dungeondraft
+Icon=com.dungeondraft.Dungeondraft
+Terminal=false
+Type=Application
+Categories=Graphics;
